@@ -1,0 +1,11 @@
+part,key_requirement,qty,supplier_1,price_1,supplier_2,price_2,chosen,reason
+Battery monitor AFE,13 series cells,1,,,,,,
+Microcontroller,ADC and CAN,1,,,,,,
+Current shunt,low ohm and rated for peak current,1,,,,,,
+Protection MOSFET,voltage margin above 54.6 V pack,4,,,,,,
+NTC thermistor,10 k,3,,,,,,
+Balancing resistor,power rated,13,,,,,,
+DC-DC regulator,input above pack maximum,1,,,,,,
+CAN transceiver,automotive grade,1,,,,,,
+Fuse,above 60 A,1,,,,,,
+Connectors and PCB,as per design,1,,,,,,
